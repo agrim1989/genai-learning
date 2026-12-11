@@ -1,7 +1,3 @@
 # Agent Coding Rules
-- **[rule-2fdd59569f] PR Standard #1**: [vc]: #jtqaVuVqwpDKZa1Bk7wy+Dr5ha2sAweKcQulqN5kKp8=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJnZW5haS1sZWFybmluZyIsInByb2plY3RJZCI6InByal81UDZJSmtzMno1ejZJcEZsRHpvRVp3VDczbDc4IiwiaW5zcGVjdG9yVXJsIjoiaHR0cHM6Ly92ZXJjZWwuY29tL2FncmltMTk4OXMtcHJvamVjdHMvZ2VuYWktbGVhcm5pbmcvNlNkRnlGOHhvTTF4OVFjV1paVFZEVWJXU2FWVCIsInByZXZpZXdVcmwiOiJnZW5haS1sZWFybmluZy1naXQtZmVhdC1rYW4tNS1pbXBsZW0tNGIwMjNiLWFncmltMTk4OXMtcHJvamVjdHMudmVyY2VsLmFwcCIsIm5leHRDb21taXRTdGF0dXMiOiJERVBMT1lFRCIsImxpdmVGZWVkYmFjayI6eyJyZXNvbHZlZCI6MCwidW5yZXNvbHZlZCI6MCwidG90YWwiOjAsImxpbmsiOiJnZW5haS1sZWFybmluZy1naXQtZmVhdC1rYW4tNS1pbXBsZW0tNGIwMjNiLWFncmltMTk4OXMtcHJvamVjdHMudmVyY2VsLmFwcCJ9LCJyb290RGlyZWN0b3J5IjpudWxsfV19
-The latest updates on your projects. Learn more about [Vercel for GitHub](https://vercel.link/github-learn-more).
-
-| Project | Deployment | Actions | Updated |
-| :--- | :----- | :------ | :------ |
-| <a href="https://vercel.com/agrim1989s-projects/genai-learning"><sup><img src="https://vercel.com/api/www/avatar?projectId=prj_5P6IJks2z5z6IpFlDzoEZwT73l78&teamId=team_xH58c9mm90uZ3YyZDYNxecGc&s=32" width="16" height="16" align="middle" alt="" /></sup></a> [genai-learning](https://vercel.com/agrim1989s-projects/genai-learning) | ![Ready](https://vercel.com/static/status/ready.svg) [Ready](https://vercel.com/agrim1989s-projects/genai-learning/6SdFyF8xoM1x9QcWZZTVDUbWSaVT) | [Preview](https://genai-learning-git-feat-kan-5-implem-4b023b-agrim1989s-projects.vercel.app) | <relative-time datetime="2026-12-11T05:29:02.039Z">Dec 11, 2026 5:29am UTC</relative-time> |
+- **[rule-c37605458a] PR Standard #1 (tests/test_kan_5_calculator.py)**: write more test cases to support positive and negativ scenarios
+- **[rule-956d76d9e0] PR Standard #2 (src/kan_5_calculator.py)**: Add docstring and comments for explaing
