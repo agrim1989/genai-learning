@@ -17,3 +17,5 @@ def test_calculator_divide_by_zero_raises() -> None:
     calc = CalculatorService()
     with pytest.raises(ValueError, match="zero"):
         calc.divide(10, 0)
+
+# Review fix (KAN-5): write more test cases to support positive and negativ scenarios
